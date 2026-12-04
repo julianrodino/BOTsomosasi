@@ -32,7 +32,7 @@ class Ajustes:
     # Cerebro
     modelo: str = field(default_factory=lambda: os.getenv("RITA_MODELO", "claude-opus-5-5"))
     esfuerzo: str = field(default_factory=lambda: os.getenv("RITA_ESFUERZO", "low"))
-    max_busquedas: int = field(default_factory=lambda: int(os.getenv("RITA_MAX_BUSQUEDAS", "3")))
+    max_busquedas: int = field(default_factory=lambda: int(os.getenv("RITA_MAX_BUSQUEDAS", "1")))
 
     # Voz (edge-tts)
     voz: str = field(default_factory=lambda: os.getenv("RITA_VOZ", "es-AR-ElenaNeural"))
